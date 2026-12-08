@@ -1,5 +1,14 @@
 const transactionsData = [
   {
+    "id": "261208-003893107",
+    "type": "chi",
+    "datetime": "2026-12-08T17:48:00",
+    "title": "Mua phấn",
+    "content": "Mua 2 hộp phấn, 5k/hộp",
+    "amount": "10.000 VNĐ",
+    "receiptUrl": "assets/2026-12/proof/261208-003893107.png"
+  },
+  {
     "id": "261201-000802077",
     "type": "chi",
     "datetime": "2026-12-01T07:42:00",
