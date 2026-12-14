@@ -1,5 +1,14 @@
 const transactionsData = [
   {
+    "id": "261214-004638809",
+    "type": "thu",
+    "datetime": "2026-12-14T19:37:00",
+    "title": "Ứng tạm tiền kế hoạch nhỏ",
+    "content": "Ứng tạm tiền kế hoạch nhỏ từ Bí thư lớp, khi nào lớp đóng đủ thì sẽ cho lại vào quỹ lớp",
+    "amount": "100.000 VNĐ",
+    "receiptUrl": "assets/2026-12/proof/261214-004638809.png"
+  },
+  {
     "id": "261209-000262478",
     "type": "chi",
     "datetime": "2026-12-09T03:10:00",
