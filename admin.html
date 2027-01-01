@@ -491,9 +491,9 @@
             );
             const currentJsText = new TextDecoder().decode(bytes);
 
-            // Trích xuất mảng transactionsData
+            // Trích xuất mảng transactionsData (dùng khớp tham lam để không bị cắt bởi dấu ']' trong nội dung)
             const arrayMatch = currentJsText.match(
-              /const\s+transactionsData\s*=\s*(\[\s*[\s\S]*?\])\s*;?/,
+              /const\s+transactionsData\s*=\s*(\[\s*[\s\S]*\])\s*;?\s*$/,
             );
             if (!arrayMatch)
               throw new Error(
